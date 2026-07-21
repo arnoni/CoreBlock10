@@ -1,0 +1,40 @@
+[project]
+name = "coreblock-trio"
+version = "0.1.0"
+description = "CoreBlock Trio project scaffold."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "Proprietary" }
+authors = [
+  { name = "CoreBlock Trio maintainers" }
+]
+keywords = ["coreblock", "trio"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Private :: Do Not Upload"
+]
+dependencies = []
+
+[dependency-groups]
+dev = [
+  "pytest==8.3.5",
+  "ruff==0.11.13"
+]
+
+[project.scripts]
+coreblock-trio = "coreblock_trio.cli:main"
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+pythonpath = ["."]
