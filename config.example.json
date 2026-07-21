@@ -1,0 +1,12 @@
+{
+  "environment": "development",
+  "log_level": "INFO",
+  "bootstrap": {
+    "create_missing_directories": true,
+    "validate_configuration": true
+  },
+  "paths": {
+    "data_dir": "data",
+    "output_dir": "output"
+  }
+}
